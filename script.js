@@ -68,13 +68,7 @@
   // их собирает tools/build_site.js. Тексты страницы уже переведены, здесь только
   // карточки грибов и подписи скриншотов.
   var lang = document.documentElement.lang || 'en';
-  function pageOf(code) { return code === 'en' ? 'index.html' : 'index_' + code.toLowerCase() + '.html'; }
-  // старые ссылки вида ?lang=de ведут на страницу языка
-  var qm = /[?&]lang=([a-zA-Z-]{2,7})/.exec(location.search);
-  if (qm && qm[1] !== lang && document.querySelector('.lang-list a[hreflang="' + qm[1] + '"]')) {
-    location.replace(pageOf(qm[1]) + location.hash);
-    return;
-  }
+  // выбор языка по браузеру, ?lang= и куке mt_lang делает скрипт в <head> (tools/build_site.js)
   var RU = { cat: CAT, hab: HAB, shots: SHOTS, names: {} };
   S.forEach(function (s) { RU.names[s[0]] = s[2]; });
   var EXT = window.LANG || {}, NAMES = window.LANG_NAMES || {};
@@ -97,10 +91,12 @@
       closeLangs();
       ls.hidden = !open; tg.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    // при смене языка остаёмся в том же разделе
+    // ручной выбор запоминаем в куке mt_lang (на год); остаёмся в том же разделе
     ls.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href]');
-      if (!a || !location.hash) return;
+      var a = e.target.closest('a[hreflang]');
+      if (!a) return;
+      if (window.mtSetLang) window.mtSetLang(a.getAttribute('hreflang'));
+      if (!location.hash) return;
       e.preventDefault();
       location.href = a.getAttribute('href') + location.hash;
     });
