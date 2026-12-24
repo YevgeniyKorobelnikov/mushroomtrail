@@ -70,6 +70,9 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 0.6em; }
 .btn-win:hover { background: #1d241a; }
 .win-icon { width: 26px; height: 26px; flex: none; }
 .btn-sm .win-icon { width: 18px; height: 18px; }
+/* Google Play и Windows в одну строку поровну; не влезают — каждая на своей строке во всю ширину */
+.stores { display: flex; flex-wrap: wrap; gap: 12px; max-width: 100%; }
+.stores > .btn { flex: 1 1 0; min-width: max-content; padding-inline: 16px; gap: 10px; }
 .btn.on { color: #fff; background: var(--green); }
 .btn.on::before {
   content: ""; position: absolute; left: 0; right: 0; top: 0; height: 48%;
