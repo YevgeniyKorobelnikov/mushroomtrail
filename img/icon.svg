@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#3a5a40"/>
+      <stop offset="100%" stop-color="#1b2d21"/>
+    </radialGradient>
+
+    <!-- Forest Sky / Light Gradient -->
+    <linearGradient id="forestBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8fb379"/>
+      <stop offset="50%" stop-color="#b7d197"/>
+      <stop offset="100%" stop-color="#4e6e42"/>
+    </linearGradient>
+
+    <!-- Wooden Frame Gradient -->
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99558"/>
+      <stop offset="30%" stop-color="#9e6c38"/>
+      <stop offset="70%" stop-color="#7a4e24"/>
+      <stop offset="100%" stop-color="#543315"/>
+    </linearGradient>
+    <linearGradient id="woodInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3b778"/>
+      <stop offset="100%" stop-color="#6b421c"/>
+    </linearGradient>
+
+    <!-- Hat & Jacket Gradients -->
+    <linearGradient id="hatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6d7a51"/>
+      <stop offset="100%" stop-color="#3f4a2e"/>
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a7a52"/>
+      <stop offset="100%" stop-color="#52462d"/>
+    </linearGradient>
+
+    <!-- Skin Gradient -->
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2c4a2"/>
+      <stop offset="100%" stop-color="#d49872"/>
+    </linearGradient>
+
+    <!-- Beard Gradient -->
+    <linearGradient id="beardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0ece1"/>
+      <stop offset="100%" stop-color="#c9c2b2"/>
+    </linearGradient>
+
+    <!-- Mushroom Cap Gradients -->
+    <radialGradient id="porciniCap" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d48c46"/>
+      <stop offset="60%" stop-color="#9c5522"/>
+      <stop offset="100%" stop-color="#63300d"/>
+    </radialGradient>
+    <linearGradient id="chanterelleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd147"/>
+      <stop offset="100%" stop-color="#d48b15"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#efe3cc"/>
+      <stop offset="50%" stop-color="#dfd0b2"/>
+      <stop offset="100%" stop-color="#b8a482"/>
+    </linearGradient>
+
+    <!-- Basket Gradient -->
+    <linearGradient id="basketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cfa065"/>
+      <stop offset="100%" stop-color="#7d5324"/>
+    </linearGradient>
+
+    <!-- Sunbeam -->
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Shield Clip Path -->
+    <clipPath id="shieldClip">
+      <path d="M256,64 C290,64 315,78 360,82 C398,85 415,108 422,135 C428,160 416,215 432,265 C416,320 408,365 370,398 C332,430 288,448 256,466 C224,448 180,430 142,398 C104,365 96,320 80,265 C96,215 84,160 90,135 C97,108 114,85 152,82 C197,78 222,64 256,64 Z"/>
+    </clipPath>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0d1710" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+
+  <!-- Wooden Shield Frame Outer Shadow -->
+  <g filter="url(#shadow)">
+    <!-- Shield Background & Forest Scene -->
+    <g clip-path="url(#shieldClip)">
+      <rect x="60" y="50" width="392" height="430" fill="url(#forestBg)"/>
+
+      <!-- Far Trees -->
+      <path d="M105,60 L125,60 L132,380 L95,380 Z" fill="#5e7d54"/>
+      <path d="M170,60 L185,60 L190,380 L165,380 Z" fill="#6b8c5f"/>
+      <path d="M335,60 L355,60 L365,380 L328,380 Z" fill="#5e7d54"/>
+      <path d="M390,60 L412,60 L418,380 L385,380 Z" fill="#4f6b47"/>
+
+      <!-- Foliage Blobs -->
+      <ellipse cx="115" cy="110" rx="55" ry="38" fill="#4a693e"/>
+      <ellipse cx="395" cy="105" rx="60" ry="42" fill="#4a693e"/>
+      <ellipse cx="256" cy="80" rx="90" ry="40" fill="#6b8f56"/>
+      <ellipse cx="110" cy="240" rx="45" ry="50" fill="#3f5c35"/>
+      <ellipse cx="405" cy="250" rx="50" ry="55" fill="#3f5c35"/>
+
+      <!-- Sunbeams -->
+      <polygon points="360,60 410,60 280,320 200,320" fill="url(#beamGrad)"/>
+      <polygon points="290,60 325,60 190,320 140,320" fill="url(#beamGrad)"/>
+
+      <!-- Soft Fireflies / Dust -->
+      <circle cx="155" cy="175" r="2.5" fill="#fff8c4" opacity="0.8"/>
+      <circle cx="345" cy="155" r="3" fill="#fff8c4" opacity="0.9"/>
+      <circle cx="380" cy="215" r="2" fill="#fff8c4" opacity="0.7"/>
+      <circle cx="130" cy="280" r="2" fill="#fff8c4" opacity="0.7"/>
+
+      <!-- Mushroom Picker Character -->
+      <g id="character">
+        <!-- Shoulders & Jacket Body -->
+        <path d="M105,410 C105,300 125,220 170,198 L256,185 L342,198 C382,220 400,285 405,410 Z" fill="url(#jacketGrad)" stroke="#2b2316" stroke-width="4"/>
+
+        <!-- Backpack Straps -->
+        <path d="M178,195 L162,320 L184,325 L198,195 Z" fill="#6e4a2b" stroke="#2b2316" stroke-width="3"/>
+        <path d="M312,195 L322,315 L302,320 L292,195 Z" fill="#6e4a2b" stroke="#2b2316" stroke-width="3"/>
+
+        <!-- Crossbody Strap -->
+        <path d="M300,205 L210,370 L226,378 L315,212 Z" fill="#5c3b20" stroke="#2b2316" stroke-width="3"/>
+
+        <!-- Inner Shirt & Scarf/Neckerchief -->
+        <path d="M218,192 L256,285 L294,192 Z" fill="#5c6b45" stroke="#2b2316" stroke-width="3"/>
+        <path d="M216,192 Q256,232 296,192 L286,210 Q256,245 226,210 Z" fill="#7a633d" stroke="#2b2316" stroke-width="3"/>
+        <!-- Scarf Knot -->
+        <ellipse cx="256" cy="222" rx="14" ry="11" fill="#8f754a" stroke="#2b2316" stroke-width="3"/>
+        <path d="M248,228 L236,264 L250,256 Z" fill="#7a633d" stroke="#2b2316" stroke-width="2.5"/>
+        <path d="M264,228 L276,262 L262,256 Z" fill="#7a633d" stroke="#2b2316" stroke-width="2.5"/>
+
+        <!-- Jacket Collar -->
+        <path d="M204,185 L214,218 L242,202 L222,182 Z" fill="#7a6b48" stroke="#2b2316" stroke-width="3"/>
+        <path d="M308,185 L298,218 L270,202 L290,182 Z" fill="#7a6b48" stroke="#2b2316" stroke-width="3"/>
+
+        <!-- Jacket Patch (left shoulder) -->
+        <rect x="128" y="258" width="28" height="32" rx="3" transform="rotate(-14 142 274)" fill="#8c694a" stroke="#3b2c1d" stroke-width="2.5" stroke-dasharray="4 2"/>
+
+        <!-- Chest Pocket -->
+        <path d="M286,256 L332,256 L330,302 L288,302 Z" fill="#736341" stroke="#2b2316" stroke-width="2.5"/>
+        <path d="M284,256 L334,256 L332,272 L309,280 L286,272 Z" fill="#85734d" stroke="#2b2316" stroke-width="2.5"/>
+        <circle cx="309" cy="268" r="3" fill="#3b311e"/>
+
+        <!-- Belt & Buckle -->
+        <rect x="195" y="370" width="135" height="22" fill="#593a1f" stroke="#2b2316" stroke-width="3"/>
+        <rect x="260" y="366" width="24" height="30" rx="3" fill="#8c8c8c" stroke="#2b2316" stroke-width="3"/>
+        <rect x="266" y="372" width="12" height="18" rx="1" fill="#593a1f"/>
+
+        <!-- Knife Sheath & Handle -->
+        <g transform="rotate(14 316 365)">
+          <path d="M304,358 L328,358 L322,425 L308,425 Z" fill="#6e4221" stroke="#2b2316" stroke-width="3"/>
+          <!-- Knife Handle -->
+          <rect x="307" y="316" width="18" height="36" rx="5" fill="#7a4424" stroke="#2b2316" stroke-width="3"/>
+          <path d="M307,322 Q316,310 325,322" fill="#b0b8bd" stroke="#2b2316" stroke-width="2.5"/>
+          <rect x="305" y="350" width="22" height="8" rx="2" fill="#b0b8bd" stroke="#2b2316" stroke-width="2.5"/>
+        </g>
+
+        <!-- Head & Ears -->
+        <ellipse cx="206" cy="145" rx="12" ry="18" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="3"/>
+        <ellipse cx="306" cy="145" rx="12" ry="18" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="3"/>
+        <ellipse cx="256" cy="146" rx="48" ry="54" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="3.5"/>
+
+        <!-- Gray Hair Sides -->
+        <path d="M204,116 Q198,140 212,158 Q216,136 220,120 Z" fill="#d9d4c7" stroke="#2b2316" stroke-width="2.5"/>
+        <path d="M308,116 Q314,140 300,158 Q296,136 292,120 Z" fill="#d9d4c7" stroke="#2b2316" stroke-width="2.5"/>
+
+        <!-- Eyes & Eyebrows -->
+        <path d="M225,124 Q238,116 248,125" fill="none" stroke="#9e988a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M264,125 Q274,116 287,124" fill="none" stroke="#9e988a" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="236" cy="136" r="4.5" fill="#2b2316"/>
+        <circle cx="237.5" cy="134.5" r="1.5" fill="#ffffff"/>
+        <circle cx="276" cy="136" r="4.5" fill="#2b2316"/>
+        <circle cx="277.5" cy="134.5" r="1.5" fill="#ffffff"/>
+
+        <!-- Nose -->
+        <path d="M252,135 Q244,158 256,161 Q268,158 260,135" fill="#d99471" stroke="#2b2316" stroke-width="2.5"/>
+
+        <!-- Warm Cheeks -->
+        <ellipse cx="228" cy="154" rx="10" ry="6" fill="#d97562" opacity="0.35"/>
+        <ellipse cx="284" cy="154" rx="10" ry="6" fill="#d97562" opacity="0.35"/>
+
+        <!-- Beard -->
+        <path d="M210,154 C210,200 232,216 256,216 C280,216 302,200 302,154 C290,174 274,182 256,182 C238,182 222,174 210,154 Z" fill="url(#beardGrad)" stroke="#2b2316" stroke-width="3.5"/>
+
+        <!-- Mustache & Smile -->
+        <path d="M234,172 Q256,190 278,172 Z" fill="#63261e" stroke="#2b2316" stroke-width="2.5"/>
+        <path d="M238,173 Q256,182 274,173" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+        <path d="M256,162 Q232,156 218,170 Q235,178 256,168 Q277,178 294,170 Q280,156 256,162 Z" fill="#f5f2ea" stroke="#2b2316" stroke-width="2.8"/>
+
+        <!-- Raised Left Arm & Hand Holding Big Mushroom -->
+        <path d="M342,300 L372,272 L396,290 L358,345 Z" fill="url(#jacketGrad)" stroke="#2b2316" stroke-width="3.5"/>
+        <!-- Hand Back -->
+        <rect x="362" y="218" width="38" height="48" rx="16" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="3"/>
+
+        <!-- Big Porcini Mushroom Being Held -->
+        <g transform="translate(362, 165) rotate(-8)">
+          <!-- Stem -->
+          <path d="M2,38 C-4,55 -8,75 8,82 C24,88 34,76 28,55 L24,38 Z" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="3"/>
+          <!-- Cap Underside -->
+          <ellipse cx="14" cy="36" rx="34" ry="12" fill="#d9be82" stroke="#2b2316" stroke-width="3"/>
+          <!-- Cap Top -->
+          <path d="M-20,36 C-22,2 4,-8 14,-8 C24,-8 50,2 48,36 C32,26 -4,26 -20,36 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="3"/>
+          <!-- Cap Highlight -->
+          <path d="M-6,12 Q10,-2 24,6" fill="none" stroke="#ffd89c" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+        </g>
+
+        <!-- Fingers gripping stem -->
+        <rect x="372" y="220" width="28" height="11" rx="5.5" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="2.5"/>
+        <rect x="374" y="232" width="26" height="11" rx="5.5" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="2.5"/>
+        <rect x="372" y="244" width="24" height="11" rx="5.5" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="2.5"/>
+
+        <!-- Wicker Basket with Mushrooms -->
+        <g id="basket" transform="translate(152, 265)">
+          <!-- Handle -->
+          <path d="M12,56 C12,-18 106,-18 106,56" fill="none" stroke="#8f5d29" stroke-width="11" stroke-linecap="round"/>
+          <path d="M12,56 C12,-18 106,-18 106,56" fill="none" stroke="#2b2316" stroke-width="3" stroke-linecap="round"/>
+
+          <!-- Mushrooms inside Basket -->
+          <!-- Left Porcini -->
+          <g transform="translate(12, 22) rotate(-18)">
+            <rect x="8" y="22" width="16" height="24" rx="5" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2.5"/>
+            <path d="M-2,24 C0,4 32,4 34,24 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2.5"/>
+          </g>
+          <!-- Center Chanterelle -->
+          <g transform="translate(46, 16) rotate(4)">
+            <path d="M12,42 L10,20 L-6,8 C4,4 28,4 38,8 L22,20 L24,42 Z" fill="url(#chanterelleGrad)" stroke="#2b2316" stroke-width="2.5"/>
+            <path d="M4,10 L14,24 M16,8 L16,24 M28,10 L18,24" stroke="#b06a0c" stroke-width="1.5"/>
+          </g>
+          <!-- Right Porcini -->
+          <g transform="translate(76, 26) rotate(16)">
+            <rect x="8" y="20" width="18" height="24" rx="6" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2.5"/>
+            <path d="M-2,22 C0,2 34,2 36,22 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2.5"/>
+          </g>
+          <!-- Front Small Porcini -->
+          <g transform="translate(44, 38)">
+            <rect x="10" y="18" width="14" height="16" rx="4" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2.5"/>
+            <path d="M2,18 C4,2 30,2 32,18 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2.5"/>
+          </g>
+
+          <!-- Basket Body -->
+          <path d="M2,56 L116,56 L100,118 C96,128 22,128 18,118 Z" fill="url(#basketGrad)" stroke="#2b2316" stroke-width="3.5"/>
+          <!-- Weave Lines -->
+          <path d="M6,72 L112,72 M10,88 L108,88 M14,104 L104,104" stroke="#4f3314" stroke-width="2.5"/>
+          <path d="M26,56 L30,122 M46,56 L48,124 M68,56 L66,124 M90,56 L86,122" stroke="#4f3314" stroke-width="2"/>
+          <!-- Basket Rim -->
+          <rect x="0" y="50" width="118" height="12" rx="6" fill="#ab773d" stroke="#2b2316" stroke-width="3"/>
+        </g>
+
+        <!-- Right Forearm & Hand Holding Basket -->
+        <path d="M105,335 C120,375 155,392 208,385 L208,358 C170,362 145,350 135,320 Z" fill="url(#jacketGrad)" stroke="#2b2316" stroke-width="3.5"/>
+        <ellipse cx="212" cy="372" rx="22" ry="14" fill="url(#skinGrad)" stroke="#2b2316" stroke-width="3"/>
+      </g>
+    </g>
+
+    <!-- Wooden Shield Frame Outline -->
+    <path d="M256,64 C290,64 315,78 360,82 C398,85 415,108 422,135 C428,160 416,215 432,265 C416,320 408,365 370,398 C332,430 288,448 256,466 C224,448 180,430 142,398 C104,365 96,320 80,265 C96,215 84,160 90,135 C97,108 114,85 152,82 C197,78 222,64 256,64 Z"
+          fill="none" stroke="url(#woodGrad)" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M256,64 C290,64 315,78 360,82 C398,85 415,108 422,135 C428,160 416,215 432,265 C416,320 408,365 370,398 C332,430 288,448 256,466 C224,448 180,430 142,398 C104,365 96,320 80,265 C96,215 84,160 90,135 C97,108 114,85 152,82 C197,78 222,64 256,64 Z"
+          fill="none" stroke="#2b1908" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Inner Frame Trim Highlight -->
+    <path d="M256,73 C288,73 313,86 356,90 C390,93 406,113 413,138 C419,162 408,215 422,265 C407,317 399,360 364,391 C329,421 286,438 256,455 C226,438 183,421 148,391 C113,360 105,317 90,265 C104,215 93,162 99,138 C106,113 122,93 156,90 C199,86 224,73 256,73 Z"
+          fill="none" stroke="url(#woodInner)" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Hat Drawn Overlapping Top of Shield Frame -->
+  <g id="hat" transform="translate(0, 2)">
+    <!-- Hat Crown -->
+    <path d="M204,104 C202,68 220,42 252,42 C282,42 296,64 302,102 Z" fill="url(#hatGrad)" stroke="#2b2316" stroke-width="3.5"/>
+    <!-- Hat Band -->
+    <path d="M202,94 Q254,84 304,92 L306,104 Q254,96 200,106 Z" fill="#6e4b2b" stroke="#2b2316" stroke-width="3"/>
+    <!-- Hat Brim -->
+    <path d="M168,122 C178,94 218,86 258,86 C298,86 332,96 338,118 C306,104 202,108 168,122 Z" fill="#4f5c39" stroke="#2b2316" stroke-width="3.5"/>
+    <!-- Oak Leaf on Hat -->
+    <g transform="translate(194, 80) rotate(-25)">
+      <path d="M0,12 C8,0 24,0 32,12 C24,24 8,24 0,12 Z" fill="#c97b32" stroke="#2b2316" stroke-width="2.5"/>
+      <path d="M0,12 L28,12" stroke="#5c3310" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Decorative Moss, Leaves & Mushrooms at Bottom of Frame -->
+  <g id="decorations">
+    <!-- Left Vine & Leaves -->
+    <path d="M88,325 Q68,365 110,415" fill="none" stroke="#4d7335" stroke-width="5" stroke-linecap="round"/>
+    <path d="M92,388 C62,380 55,355 72,340 C86,356 92,374 92,388 Z" fill="#8fb346" stroke="#2b2316" stroke-width="2.5"/>
+    <path d="M116,408 C88,418 82,438 102,448 C118,434 122,420 116,408 Z" fill="#d99a36" stroke="#2b2316" stroke-width="2.5"/>
+
+    <!-- Right Vine & Leaves -->
+    <path d="M424,335 Q436,375 398,418" fill="none" stroke="#4d7335" stroke-width="5" stroke-linecap="round"/>
+    <path d="M416,392 C446,384 452,358 434,344 C422,360 416,376 416,392 Z" fill="#7da13f" stroke="#2b2316" stroke-width="2.5"/>
+    <path d="M394,412 C422,422 428,442 406,450 C392,436 388,422 394,412 Z" fill="#6d9136" stroke="#2b2316" stroke-width="2.5"/>
+
+    <!-- Small Left Mushroom -->
+    <g transform="translate(106, 368) rotate(-15)">
+      <rect x="10" y="18" width="12" height="22" rx="4" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2.5"/>
+      <path d="M0,18 C2,0 30,0 32,18 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2.5"/>
+    </g>
+
+    <!-- Small Right Mushrooms -->
+    <g transform="translate(362, 372) rotate(12)">
+      <rect x="10" y="18" width="12" height="24" rx="4" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2.5"/>
+      <path d="M0,18 C2,0 30,0 32,18 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(342, 392) rotate(-12)">
+      <rect x="6" y="12" width="8" height="14" rx="3" fill="url(#stemGrad)" stroke="#2b2316" stroke-width="2"/>
+      <path d="M0,12 C2,0 18,0 20,12 Z" fill="url(#porciniCap)" stroke="#2b2316" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
