@@ -67,6 +67,7 @@ window.LANG.de = {
   a7: '<h4>🐜 Ameisenhaufen</h4><p>Im Wald gibt es etwa zehn Ameisenhaufen, auf jedem herrscht emsiges Treiben. Stör die Ameisen nicht.</p>',
   up: 'Nach oben ▲',
   gp_get: 'Für Android laden',
+  win_get: 'Für PC laden',
   cat: { edible: 'essbar', inedible: 'ungenießbar', poison: 'giftig', berry: 'Beere' },
   hab: { spruce: 'Fichte', pine: 'Kiefer', birch: 'Birke', oak: 'Eiche', aspen: 'Espe', moss: 'Moos', glade: 'Lichtungen', stump: 'Baumstümpfe', swamp: 'Sumpf', water: 'am Wasser', bush: 'Sträucher' },
   shots: ['Start: der Pfad am Häuschen im Morgennebel', 'Der Aussichtsturm auf dem Hügel', 'Die Försterhütte', 'Ein Bär! Lauf in Deckung', 'Das Tagebuch des Försters: die Tiere unseres Waldes', 'Kampagne: sechs Missionen', 'Waldkarte'],

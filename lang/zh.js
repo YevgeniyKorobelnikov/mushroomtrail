@@ -67,6 +67,7 @@ window.LANG.zh = {
   a7: '<h4>🐜 蚁丘</h4><p>森林里大约有十来个蚁丘，每个都忙个不停。请不要打扰蚂蚁。</p>',
   up: '返回顶部 ▲',
   gp_get: '下载 Android 版',
+  win_get: '下载电脑版',
   cat: { edible: '可食用', inedible: '不可食用', poison: '有毒', berry: '浆果' },
   hab: { spruce: '云杉林', pine: '松林', birch: '桦树林', oak: '橡树林', aspen: '山杨林', moss: '苔藓', glade: '林间空地', stump: '树桩', swamp: '沼泽', water: '水边', bush: '灌木丛' },
   shots: ['起点：晨雾中小木屋旁的小径', '山丘上的瞭望塔', '护林员小屋', '有熊！快跑去避难', '护林员日志：我们森林里的动物', '战役：六个任务', '森林地图'],

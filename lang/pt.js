@@ -67,6 +67,7 @@ window.LANG.pt = {
   a7: '<h4>🐜 Formigueiro</h4><p>Há uns dez formigueiros na floresta, e em cada um o trabalho não para. Não perturbe as formigas.</p>',
   up: 'Voltar ao topo ▲',
   gp_get: 'Baixe para Android',
+  win_get: 'Baixe para PC',
   cat: { edible: 'comestível', inedible: 'não comestível', poison: 'venenoso', berry: 'frutinha' },
   hab: { spruce: 'abeto', pine: 'pinheiro', birch: 'bétula', oak: 'carvalho', aspen: 'choupo-tremedor', moss: 'musgo', glade: 'clareiras', stump: 'tocos', swamp: 'pântano', water: 'perto da água', bush: 'arbustos' },
   shots: ['Início: a trilha perto da casinha na neblina da manhã', 'A torre de vigia na colina', 'A cabana do guarda-florestal', 'Urso! Corra para o abrigo', 'O diário do guarda-florestal: os animais da nossa floresta', 'Campanha: seis missões', 'Mapa da floresta'],

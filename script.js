@@ -210,6 +210,19 @@
     if (Math.abs(dx) > 50 && list.length > 1) step(dx < 0 ? 1 : -1);
   });
 
+  // ---------- скачивание Windows-версии ----------
+  // при клике асинхронно стучимся в счётчик (d.php сам пишет в stat.log дату, IP, реферер и браузер),
+  // скачивание файла по ссылке не ждёт ответа
+  var DL_STAT = 'https://shishkaproject.ua/download/d.php';
+  document.querySelectorAll('[data-dl-win]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try {
+        fetch(DL_STAT, { method: 'GET', mode: 'no-cors', cache: 'no-store', keepalive: true,
+          referrerPolicy: 'no-referrer-when-downgrade' }).catch(function () {});
+      } catch (e) { /* старый браузер без fetch — просто скачиваем */ }
+    });
+  });
+
   // ---------- навигация ----------
   var topbar = document.getElementById('topbar'), nav = document.getElementById('nav'),
       burger = document.getElementById('burger'), toTop = document.getElementById('toTop');

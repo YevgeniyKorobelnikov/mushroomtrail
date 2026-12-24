@@ -67,6 +67,7 @@ window.LANG.sk = {
   a7: '<h4>🐜 Mravenisko</h4><p>V lese je asi desať mravenísk a na každom sa čulo pracuje. Mravce nerušte.</p>',
   up: 'Hore ▲',
   gp_get: 'Stiahnuť pre Android',
+  win_get: 'Stiahnuť pre PC',
   cat: { edible: 'jedlá', inedible: 'nejedlá', poison: 'jedovatá', berry: 'lesný plod' },
   hab: { spruce: 'smrek', pine: 'borovica', birch: 'breza', oak: 'dub', aspen: 'osika', moss: 'mach', glade: 'čistiny', stump: 'pne', swamp: 'močiar', water: 'pri vode', bush: 'kríky' },
   shots: ['Štart: cestička pri domčeku v rannej hmle', 'Rozhľadňa na kopci', 'Chata horára', 'Medveď! Utekajte do úkrytu', 'Denník horára: zvieratá nášho lesa', 'Kampaň: šesť misií', 'Mapa lesa'],

@@ -67,6 +67,7 @@ window.LANG.it = {
   a7: '<h4>🐜 Formicaio</h4><p>Nel bosco ci sono una decina di formicai, e su ognuno il lavoro ferve. Non disturbare le formiche.</p>',
   up: 'Torna su ▲',
   gp_get: 'Scarica per Android',
+  win_get: 'Scarica per PC',
   cat: { edible: 'commestibile', inedible: 'non commestibile', poison: 'velenoso', berry: 'frutto di bosco' },
   hab: { spruce: 'abete', pine: 'pino', birch: 'betulla', oak: 'quercia', aspen: 'pioppo tremulo', moss: 'muschio', glade: 'radure', stump: 'ceppi', swamp: 'palude', water: 'vicino all\'acqua', bush: 'cespugli' },
   shots: ['Partenza: il sentiero vicino alla casetta nella nebbia del mattino', 'La torre di avvistamento sulla collina', 'La capanna del guardiaboschi', 'Un orso! Corri al riparo', 'Il diario del guardiaboschi: gli animali del nostro bosco', 'Campagna: sei missioni', 'Mappa del bosco'],

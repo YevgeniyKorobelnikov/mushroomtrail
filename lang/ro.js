@@ -67,6 +67,7 @@ window.LANG.ro = {
   a7: '<h4>🐜 Mușuroi de furnici</h4><p>În pădure sunt vreo zece mușuroaie și pe fiecare se muncește din greu. Nu deranja furnicile.</p>',
   up: 'Sus ▲',
   gp_get: 'Descarcă pentru Android',
+  win_get: 'Descarcă pentru PC',
   cat: { edible: 'comestibilă', inedible: 'necomestibilă', poison: 'otrăvitoare', berry: 'fruct de pădure' },
   hab: { spruce: 'molid', pine: 'pin', birch: 'mesteacăn', oak: 'stejar', aspen: 'plop tremurător', moss: 'mușchi', glade: 'poieni', stump: 'buturugi', swamp: 'mlaștină', water: 'lângă apă', bush: 'tufișuri' },
   shots: ['Start: poteca de lângă căsuță în ceața dimineții', 'Turnul de observație de pe deal', 'Cabana pădurarului', 'Ursul! Fugi la adăpost', 'Jurnalul pădurarului: animalele pădurii noastre', 'Campania: șase misiuni', 'Harta pădurii'],

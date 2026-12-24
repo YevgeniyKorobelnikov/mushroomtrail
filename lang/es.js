@@ -67,6 +67,7 @@ window.LANG.es = {
   a7: '<h4>🐜 Hormiguero</h4><p>En el bosque hay una decena de hormigueros, y en todos hay un trajín constante. No molestes a las hormigas.</p>',
   up: 'Volver arriba ▲',
   gp_get: 'Descargar para Android',
+  win_get: 'Descargar para PC',
   cat: { edible: 'comestible', inedible: 'no comestible', poison: 'venenosa', berry: 'fruto del bosque' },
   hab: { spruce: 'abeto', pine: 'pino', birch: 'abedul', oak: 'roble', aspen: 'álamo temblón', moss: 'musgo', glade: 'claros', stump: 'tocones', swamp: 'pantano', water: 'cerca del agua', bush: 'arbustos' },
   shots: ['Inicio: la senda junto a la casita en la niebla de la mañana', 'La torre de vigilancia en la colina', 'La cabaña del guarda forestal', '¡Un oso! Corre a refugiarte', 'El diario del guarda forestal: los animales de nuestro bosque', 'Campaña: seis misiones', 'Mapa del bosque'],

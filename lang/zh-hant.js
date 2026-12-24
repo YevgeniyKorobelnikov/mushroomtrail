@@ -67,6 +67,7 @@ window.LANG['zh-Hant'] = {
   a7: '<h4>🐜 蟻丘</h4><p>森林裡大約有十來個蟻丘，每個都忙個不停。請不要打擾螞蟻。</p>',
   up: '回到頂部 ▲',
   gp_get: '下載 Android 版',
+  win_get: '下載電腦版',
   cat: { edible: '可食用', inedible: '不可食用', poison: '有毒', berry: '漿果' },
   hab: { spruce: '雲杉林', pine: '松林', birch: '樺樹林', oak: '橡樹林', aspen: '山楊林', moss: '苔蘚', glade: '林間空地', stump: '樹樁', swamp: '沼澤', water: '水邊', bush: '灌木叢' },
   shots: ['起點：晨霧中小木屋旁的小徑', '山丘上的瞭望塔', '護林員小屋', '有熊！快跑去避難', '護林員日誌：我們森林裡的動物', '戰役：六個任務', '森林地圖'],

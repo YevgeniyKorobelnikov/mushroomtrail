@@ -67,6 +67,7 @@ window.LANG.fr = {
   a7: '<h4>🐜 Fourmilière</h4><p>La forêt compte une dizaine de fourmilières, chacune en pleine effervescence. Ne dérangez pas les fourmis.</p>',
   up: 'Haut de page ▲',
   gp_get: 'Télécharger pour Android',
+  win_get: 'Télécharger pour PC',
   cat: { edible: 'comestible', inedible: 'non comestible', poison: 'toxique', berry: 'baie' },
   hab: { spruce: 'épicéa', pine: 'pin', birch: 'bouleau', oak: 'chêne', aspen: 'tremble', moss: 'mousse', glade: 'clairières', stump: 'souches', swamp: 'marais', water: 'près de l\'eau', bush: 'buissons' },
   shots: ['Départ : le sentier près de la maisonnette dans la brume du matin', 'La tour de guet sur la colline', 'La cabane du garde forestier', 'Un ours ! Courez vous abriter', 'Le carnet du garde forestier : les animaux de notre forêt', 'Campagne : six missions', 'Carte de la forêt'],

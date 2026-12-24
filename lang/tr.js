@@ -67,6 +67,7 @@ window.LANG.tr = {
   a7: '<h4>🐜 Karınca yuvası</h4><p>Ormanda on kadar karınca yuvası var, her birinde iş kaynıyor. Karıncaları rahatsız etmeyin.</p>',
   up: 'Yukarı ▲',
   gp_get: 'Android için indir',
+  win_get: 'PC için indir',
   cat: { edible: 'yenebilir', inedible: 'yenmez', poison: 'zehirli', berry: 'meyve' },
   hab: { spruce: 'ladin', pine: 'çam', birch: 'huş', oak: 'meşe', aspen: 'titrek kavak', moss: 'yosun', glade: 'açıklıklar', stump: 'kütükler', swamp: 'bataklık', water: 'su kenarı', bush: 'çalılar' },
   shots: ['Başlangıç: sabah sisinde kulübenin yanındaki patika', 'Tepedeki gözetleme kulesi', 'Korucu kulübesi', 'Ayı! Sığınağa koşun', 'Korucu günlüğü: ormanımızın hayvanları', 'Sefer: altı görev', 'Orman haritası'],

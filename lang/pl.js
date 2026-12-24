@@ -67,6 +67,7 @@ window.LANG.pl = {
   a7: '<h4>🐜 Mrowisko</h4><p>W lesie jest około dziesięciu mrowisk i na każdym wre praca. Nie niepokój mrówek.</p>',
   up: 'Do góry ▲',
   gp_get: 'Pobierz na Androida',
+  win_get: 'Pobierz na PC',
   cat: { edible: 'jadalny', inedible: 'niejadalny', poison: 'trujący', berry: 'owoc leśny' },
   hab: { spruce: 'świerk', pine: 'sosna', birch: 'brzoza', oak: 'dąb', aspen: 'osika', moss: 'mech', glade: 'polany', stump: 'pniaki', swamp: 'bagno', water: 'przy wodzie', bush: 'krzewy' },
   shots: ['Start: ścieżka przy domku w porannej mgle', 'Wieża obserwacyjna na wzgórzu', 'Chatka leśniczego', 'Niedźwiedź! Uciekaj do kryjówki', 'Dziennik leśniczego: zwierzęta naszego lasu', 'Kampania: sześć misji', 'Mapa lasu'],

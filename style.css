@@ -65,6 +65,11 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 0.6em; }
 .gp-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1; }
 .gp-text small { font-size: 12px; font-weight: normal; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .gp-text b { font-size: 22px; }
+/* кнопка Windows-версии: в пару к Google Play */
+.btn-win { gap: 12px; color: #fff; background: #10130f; justify-content: center; }
+.btn-win:hover { background: #1d241a; }
+.win-icon { width: 26px; height: 26px; flex: none; }
+.btn-sm .win-icon { width: 18px; height: 18px; }
 .btn.on { color: #fff; background: var(--green); }
 .btn.on::before {
   content: ""; position: absolute; left: 0; right: 0; top: 0; height: 48%;

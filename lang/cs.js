@@ -67,6 +67,7 @@ window.LANG.cs = {
   a7: '<h4>🐜 Mraveniště</h4><p>V lese je asi deset mravenišť a na každém se čile pracuje. Mravence nerušte.</p>',
   up: 'Nahoru ▲',
   gp_get: 'Stáhnout pro Android',
+  win_get: 'Stáhnout pro PC',
   cat: { edible: 'jedlá', inedible: 'nejedlá', poison: 'jedovatá', berry: 'lesní plod' },
   hab: { spruce: 'smrk', pine: 'borovice', birch: 'bříza', oak: 'dub', aspen: 'osika', moss: 'mech', glade: 'paseky', stump: 'pařezy', swamp: 'bažina', water: 'u vody', bush: 'keře' },
   shots: ['Start: stezka u chaloupky v ranní mlze', 'Rozhledna na kopci', 'Chata hajného', 'Medvěd! Utíkejte do úkrytu', 'Deník hajného: zvířata našeho lesa', 'Kampaň: šest misí', 'Mapa lesa'],
