@@ -223,6 +223,28 @@
     });
   });
 
+  // ---------- Android: кнопки Google Play ----------
+  // ANDROID_TEST = true — тестовый режим: кнопки ведут не в Google Play, а на скачивание APK с сайта.
+  // Когда игра выйдет в Google Play, поставить false — вернутся ссылки на магазин.
+  var ANDROID_TEST = true;
+  var ANDROID_APK = 'downloads/MushroomTrail.apk';
+  // при клике асинхронно стучимся в счётчик Android-скачиваний, переход по ссылке ответа не ждёт
+  var GP_STAT = 'https://shishkaproject.com/www/download/a.php';
+  document.querySelectorAll('a.btn-gp').forEach(function (a) {
+    if (ANDROID_TEST) {
+      a.setAttribute('href', ANDROID_APK);
+      a.setAttribute('download', '');
+      a.removeAttribute('target');
+      a.removeAttribute('rel');
+    }
+    a.addEventListener('click', function () {
+      try {
+        fetch(GP_STAT, { method: 'GET', mode: 'no-cors', cache: 'no-store', keepalive: true,
+          referrerPolicy: 'no-referrer-when-downgrade' }).catch(function () {});
+      } catch (e) { /* старый браузер без fetch — просто переходим по ссылке */ }
+    });
+  });
+
   // ---------- навигация ----------
   var topbar = document.getElementById('topbar'), nav = document.getElementById('nav'),
       burger = document.getElementById('burger'), toTop = document.getElementById('toTop');
