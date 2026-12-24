@@ -229,7 +229,7 @@
   var ANDROID_TEST = true;
   var ANDROID_APK = 'downloads/MushroomTrail.apk';
   // при клике асинхронно стучимся в счётчик Android-скачиваний, переход по ссылке ответа не ждёт
-  var GP_STAT = 'https://shishkaproject.com/www/download/a.php';
+  var GP_STAT = 'https://shishkaproject.com/download/a.php';
   document.querySelectorAll('a.btn-gp').forEach(function (a) {
     if (ANDROID_TEST) {
       a.setAttribute('href', ANDROID_APK);
